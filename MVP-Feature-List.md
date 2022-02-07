@@ -1,4 +1,4 @@
-Welcome to the cinematch wiki!
+Welcome to the cinematch wiki! Cinematch, a goodreads clone, is a website for users to leave reviews on movies, add movies to their collections, and display the status on movies they are currently watching.  
 
 # MVP List
 ## 1. New account creation, log in, log out, and guest/demo login
@@ -10,13 +10,17 @@ Welcome to the cinematch wiki!
 
 ## 2. Hosting on Heroku
 ## 3. Movies
-* logged in users can view available data on each movie within data
-* logged in users can add movies to their collection
-* all users can see reviews on each movie
-* all users can see descriptions for each movie
-* all users can see the poster of the movie
+* Logged in users can view personally associated data on each movie
+* All users can see reviews on each movie
+* All users can see descriptions for each movie
+* All users can see the poster of the movie
 ## 4. Collection
+* Logged in users can create their own collections of movies categorized by genre  
+* Logged in users can add, edit, or delete collections
 ## 5. Reviews
+* Logged in users can post reviews about a movie they’ve watched
+* Logged in users can edit or delete their own reviews
+* All users can view movies’ reviews
 ## 6. Watch Status
 * Logged in users can view the status of movies in their collection (like want to watch, currently watching, and watched)
 * Logged in users can edit the status of movies in their collection

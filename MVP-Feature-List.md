@@ -32,4 +32,4 @@ Welcome to the cinematch wiki! Cinematch, a goodreads clone, is a website for us
 * Code snippets to highlight the best code
 ## 8. Bonus Features
 * Search across multiple models
-* Bonus: Tags
+* Tags

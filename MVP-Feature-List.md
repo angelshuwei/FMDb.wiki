@@ -12,7 +12,7 @@ Welcome to the cinematch wiki! Cinematch, a goodreads clone, is a website for us
 * All users can see descriptions for each movie
 * All users can see the poster of the movie
 ## 4. Collection
-* Logged in users can create their own collections of movies categorized by genre  
+* Logged in users can create their own collections of movies
 * Logged in users can add, edit, or delete collections
 ## 5. Reviews
 * Logged in users can post reviews about a movie they’ve watched

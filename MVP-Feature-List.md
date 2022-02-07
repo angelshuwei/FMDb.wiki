@@ -9,7 +9,6 @@ Welcome to the cinematch wiki! Cinematch, a goodreads clone, is a website for us
 ## 2. Hosting on Heroku
 ## 3. Movies
 * Logged in users can view personally associated data on each movie
-* All users can see reviews on each movie
 * All users can see descriptions for each movie
 * All users can see the poster of the movie
 ## 4. Collection
@@ -18,7 +17,7 @@ Welcome to the cinematch wiki! Cinematch, a goodreads clone, is a website for us
 ## 5. Reviews
 * Logged in users can post reviews about a movie they’ve watched
 * Logged in users can edit or delete their own reviews
-* All users can view movies’ reviews
+* All users can see reviews on each movie
 ## 6. Watch Status
 * Logged in users can view the status of movies in their collection (like want to watch, currently watching, and watched)
 * Logged in users can edit the status of movies in their collection

@@ -31,3 +31,5 @@ Welcome to the cinematch wiki! Cinematch, a goodreads clone, is a website for us
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 ## 8. Bonus Features
+* Search across multiple models
+* Bonus: Tags

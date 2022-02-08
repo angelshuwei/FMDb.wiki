@@ -7,9 +7,9 @@
 | email       | string    | not null, indexed, unique |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
-* index on email, unique: true
+* index on `email, unique: true`
 
-## Movie
+## `Movie`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -19,7 +19,7 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-## Collection
+## `Collection`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -27,9 +27,9 @@
 | userId      | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-* userId references user table
+* `userId` references `user` table
 
-## CollectionMovie (join table)
+## `CollectionMovie `(join table)
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
@@ -37,8 +37,8 @@
 | collectionId | integer   | not null, foreign key |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
-* movieId references movie table
-* collectionId references collection table
+* `movieId` references `movie` table
+* `collectionId` references `collection` table
 
 ## Review
 | column name | data type | details               |
@@ -50,10 +50,10 @@
 | movieId     | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-* userId references user table
-* movieId references movie table
+* `userId` references `user `table
+* `movieId` references `movie `table
 
-## WatchStatus
+## `WatchStatus`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -61,7 +61,7 @@
 | movieId     | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-* movieId references movie table
+* `movieId` references `movie` table
 
 questions:
 - is password a string data type?

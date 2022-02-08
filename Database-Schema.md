@@ -68,7 +68,9 @@ questions:
 - is multiline text a text data type? (i.e. review.content and movie.description
 - what is movie.releaseDate datatype?
 - what is review.rating datatype?
-one user can have many collections; many collections belong to one user
+- watchstatus.status should be text datatype? should we allow null??
+- one user can have many collections; many collections belong to one user
+
 ## bonus (TBD. ignore for now)
 * likes
 * comments

@@ -16,6 +16,7 @@
 
 ## Collection
 * id
+* name
 * userId
 * created_at
 * updated_at
@@ -30,6 +31,7 @@
 ## Review
 * id
 * content
+* rating
 * userId
 * movieId
 * created_at

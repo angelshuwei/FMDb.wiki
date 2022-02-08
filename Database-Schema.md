@@ -27,36 +27,47 @@
 | userId      | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-* userId references users table
+* userId references user table
 
 ## CollectionMovie (join table)
-* id
-* movieId
-* collectionId
-* created_at
-* updated_at
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | not null, primary key |
+| movieId      | integer   | not null, foreign key |
+| collectionId | integer   | not null, foreign key |
+| created_at   | datetime  | not null              |
+| updated_at   | datetime  | not null              |
+* movieId references movie table
+* collectionId references collection table
 
 ## Review
-* id
-* content
-* rating
-* userId
-* movieId
-* created_at
-* updated_at
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| content     | text      | not null              |
+| rating      | text      |                       |
+| userId      | integer   | not null, foreign key |
+| movieId     | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+* userId references user table
+* movieId references movie table
 
 ## WatchStatus
-* id
-* movieId
-* status
-* created_at
-* updated_at
-
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| status      | text      | not null              |
+| movieId     | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+* movieId references movie table
 
 questions:
 - is password a string data type?
-- is multiline text a text data type?
-- what is releaseDate datatype?
+- is multiline text a text data type? (i.e. review.content and movie.description
+- what is movie.releaseDate datatype?
+- what is review.rating datatype?
 one user can have many collections; many collections belong to one user
 ## bonus (TBD. ignore for now)
 * likes

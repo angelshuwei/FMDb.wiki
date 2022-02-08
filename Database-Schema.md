@@ -1,4 +1,4 @@
-## users
+## User
 * id
 * username
 * password
@@ -6,7 +6,7 @@
 * created_at
 * updated_at
 
-## movies
+## Movie
 * id
 * name
 * description
@@ -14,20 +14,20 @@
 * created_at
 * updated_at
 
-## collections
+## Collection
 * id
 * userId
 * created_at
 * updated_at
 
-## collections movies (join table)
+## CollectionMovie (join table)
 * id
 * movieId
 * collectionId
 * created_at
 * updated_at
 
-## reviews
+## Review
 * id
 * content
 * userId
@@ -35,7 +35,7 @@
 * created_at
 * updated_at
 
-## watch status
+## WatchStatus
 * id
 * movieId
 * status

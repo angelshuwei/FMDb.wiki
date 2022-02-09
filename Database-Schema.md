@@ -3,7 +3,7 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | username    | string    | not null                  |
-| password    | string.binary | not null,                   |
+| password    | string.binary | not null,             |
 | email       | string    | not null, indexed, unique |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |

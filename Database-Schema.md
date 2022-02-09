@@ -45,7 +45,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | content     | text      | not null              |
-| rating      | text      |                       |
+| rating      | integer   | not null              |
 | userId      | integer   | not null, foreign key |
 | movieId     | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
@@ -64,7 +64,7 @@
 * `movieId` references `movie` table
 
 questions:
-- is password a string data type?
+- what is password datatype? string? 
 - is multiline text a text data type? (i.e. review.content and movie.description
 - what is movie.releaseDate datatype?
 - what is review.rating datatype?

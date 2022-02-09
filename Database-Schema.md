@@ -15,7 +15,7 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 | description | text      |                       |
-| releaseDate | text      |                       |
+| releaseYear | integer      |                       |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -57,18 +57,13 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| status      | text      | not null              |
+| status      | string    | not null              |
 | movieId     | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 * `movieId` references `movie` table
 
 questions:
-- what is password datatype? string? 
-- is multiline text a text data type? (i.e. review.content and movie.description
-- what is movie.releaseDate datatype?
-- what is review.rating datatype?
-- watchstatus.status should be text datatype? should we allow null??
 - one user can have many collections; many collections belong to one user
 
 ## bonus (TBD. ignore for now)

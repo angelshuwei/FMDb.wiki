@@ -10,12 +10,31 @@ Acceptance Criteria:
 * The list of movies should be easy to read and tell apart from one another
 * Each movies should include a link to that movie's single resource page (/movies/:id)
 
+Reviews
+
 ## **Create**
-* As a logged in user, I can add a new movie that is not currently in the database 
+* As a logged in user, I can add a review for any movie  
 
 Acceptance Criteria:
 
-* There should be a button on the posts page to take me to a form for adding a new movie
-* The form should clearly indicate what information is necessary
+* There should be a button on the movie page to take me to a form to add a review 
+* The form should clearly indicate what information is necessary (text area, stars (out of 5) )
 * If the form is submitted with invalid data, the form should re-render with error messages
 * If the form is submitted correctly, I should be redirected to the posts page (?????)
+
+**## Update**
+* As a logged in user, I can edit my own reviews 
+
+Acceptance Criteria:
+
+* There should be a button on the movie page (where I have already left a review) to take me to a form to edit a review 
+* The form should clearly indicate what information is necessary (text area, stars (out of 5) )
+* If the form is submitted with invalid data, the form should re-render with error messages
+* If the form is submitted correctly, I should be redirected to the posts page (?????)
+
+**## Delete**
+* As a logged in user, I can delete my own reviews 
+
+Acceptance Criteria:
+
+* There should be a delete button on the movie page (where I have already left a review) to take me to a form to delete a review 

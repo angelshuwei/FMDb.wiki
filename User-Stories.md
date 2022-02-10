@@ -50,6 +50,13 @@ Acceptance Criteria:
 * Once I click the button I should see a pop up asking if I want to add the movie to a new or existing collection 
 * Once I have successfully added the movie to a collection, I should be redirected to that collection (?)
 
+## **Read**
+* As a logged in user, I can view all of my collections
+
+Acceptance Criteria:
+
+* When I click on "Collections" in the sidebar, I should be able view all the collections I have created 
+
 ## **Update**
 * As a logged in user, I can edit my own collections 
 

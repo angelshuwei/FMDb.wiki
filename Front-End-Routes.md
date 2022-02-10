@@ -14,7 +14,7 @@ This is the Cinematch's splash page with info about the site
 
 Route to page:
 
-GET /
+* GET /
 
 # /movies
 
@@ -86,4 +86,16 @@ Route to page:
 Routes from page:
 
 * DELETE /movies/:movieId/reviews/:reviewId
+
+# /users/:userId/collections
+
+This page displays all the collections a user has 
+
+Route to page:
+
+* GET /users/:userId/collections
+Routes from page:
+
+* POST /users/:userId/collection/new
+
 

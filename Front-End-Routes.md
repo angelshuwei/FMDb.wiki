@@ -94,6 +94,7 @@ This page displays all the collections a user has
 Route to page:
 
 * GET /users/:userId/collections
+
 Routes from page:
 
 * POST /users/:userId/collection/new

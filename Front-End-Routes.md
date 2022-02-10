@@ -54,9 +54,9 @@ Routes from page:
 
 * POST /users/login
 
-/movies/:movieId/new-review
+# /movies/:movieId/new-review
 
-This page displays a form for creating a new post
+This page displays a form for creating a new review for a particular movie
 
 Route to page:
 
@@ -64,4 +64,26 @@ Route to page:
 Routes from page:
 
 * POST /movies/:movieId/reviews
+
+# /movies/:movieId/reviews/:reviewId/edit
+
+This page displays a form for editing an existing review for a particular movie
+
+Route to page:
+
+* GET /movies/:movieId/reviews/:reviewId/edit
+Routes from page:
+
+* PUT /movies/:movieId/reviews
+
+# /movies/:movieId/reviews/:reviewId/delete
+
+This page displays a review with a delete button
+
+Route to page:
+
+* GET /movies/:movieId/reviews/:reviewId/delete
+Routes from page:
+
+* DELETE /movies/:movieId/reviews/:reviewId
 

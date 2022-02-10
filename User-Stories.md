@@ -72,3 +72,25 @@ Acceptance Criteria:
 
 * When I click on my congregated collections, I should be able to delete any collection
 
+# Watch Status
+
+## **Create**
+* As a logged in user, I can create add a watch status to a movie 
+
+Acceptance Criteria:
+
+* When I want to add a movie to a collection, I will be required to select a watch status ("Watched", "Want to Watch") for that movie 
+
+## **Read**
+* As a logged in user, I can view the watch status of a particular movie in any one of my collections 
+
+Acceptance Criteria:
+
+* When I click on a specific collection, I should see all the movies in that collection along with their respective watch statuses 
+
+## **Update**
+* As a logged in user, I can edit watch statuses of movies in my collections  
+
+Acceptance Criteria:
+
+* When I click on a movie in my collection, I should see a button allowing me to update the watch status 

@@ -11,7 +11,7 @@ Acceptance Criteria:
 
 # Reviews
 
-## **Create**
+### **Create**
 * As a logged in user, I can add a review for any movie  
 
 Acceptance Criteria:
@@ -21,14 +21,14 @@ Acceptance Criteria:
 * If the form is submitted with invalid data, the form should re-render with error messages
 * If the form is submitted correctly, I should be redirected to the posts page (or should it be dynamic?????)
 
-## **Read**
+### **Read**
 * As a logged in user, I can view all of the reviews I have written
 
 Acceptance Criteria:
 
 * When I click on "My Reviews" in the sidebar, I should be able view all the reviews I have written
 
-## **Update**
+### **Update**
 * As a logged in user, I can edit my own reviews 
 
 Acceptance Criteria:
@@ -38,7 +38,7 @@ Acceptance Criteria:
 * If the form is submitted with invalid data, the form should re-render with error messages
 * If the form is submitted correctly, I should be redirected to the posts page (or should it be dynamic?????)
 
-## **Delete**
+### **Delete**
 * As a logged in user, I can delete my own reviews 
 
 Acceptance Criteria:
@@ -47,7 +47,7 @@ Acceptance Criteria:
 
 # Collections
 
-## **Create**
+### **Create**
 * As a logged in user, I can create a collection of movies 
 
 Acceptance Criteria:
@@ -56,14 +56,14 @@ Acceptance Criteria:
 * Once I click the button I should see a pop up asking if I want to add the movie to a new or existing collection 
 * Once I have successfully added the movie to a collection, I should be redirected to that collection (?)
 
-## **Read**
+### **Read**
 * As a logged in user, I can view all of my collections
 
 Acceptance Criteria:
 
 * When I click on "Collections" in the sidebar, I should be able view all the collections I have created 
 
-## **Update**
+### **Update**
 * As a logged in user, I can edit my own collections 
 
 Acceptance Criteria:
@@ -71,7 +71,7 @@ Acceptance Criteria:
 * When I click on my congregated collections, I should be able to edit any collection's name
 * When I click on any single collection, I should be able to add or remove movies to the collection 
 
-## **Delete**
+### **Delete**
 * As a logged in user, I can delete my own collections 
 
 Acceptance Criteria:
@@ -80,21 +80,21 @@ Acceptance Criteria:
 
 # Watch Status
 
-## **Create**
+### **Create**
 * As a logged in user, I can create add a watch status to a movie 
 
 Acceptance Criteria:
 
 * When I want to add a movie to a collection, I will be required to select a watch status ("Watched", "Want to Watch") for that movie 
 
-## **Read**
+### **Read**
 * As a logged in user, I can view the watch status of a particular movie in any one of my collections 
 
 Acceptance Criteria:
 
 * When I click on a specific collection, I should see all the movies in that collection along with their respective watch statuses 
 
-## **Update**
+### **Update**
 * As a logged in user, I can edit watch statuses of movies in my collections  
 
 Acceptance Criteria:

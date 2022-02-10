@@ -1,14 +1,13 @@
 # Movies
 
 ## **Read**
-* As a user, I can navigate to a page that displays all of the movies...
-so that I can see all recent activity on the site
+* As a user, I can navigate to a page that displays all of the movies in the database 
 
 Acceptance Criteria:
 
-* There should be a nav link to the /movies page
+* There should be a navigation link to the "/movies" page
 * The list of movies should be easy to read and tell apart from one another
-* Each movies should include a link to that movie's single resource page (/movies/:id)
+* Each movie should include a link to that movie's single resource page (/movies/:id)
 
 # Reviews
 
@@ -18,19 +17,26 @@ Acceptance Criteria:
 Acceptance Criteria:
 
 * There should be a button on the movie page to take me to a form to add a review 
-* The form should clearly indicate what information is necessary (text area, stars (out of 5) )
+* The form should clearly indicate what information is necessary (text area to fill out, stars to select (out of 5) )
 * If the form is submitted with invalid data, the form should re-render with error messages
-* If the form is submitted correctly, I should be redirected to the posts page (?????)
+* If the form is submitted correctly, I should be redirected to the posts page (or should it be dynamic?????)
+
+## **Read**
+* As a logged in user, I can view all of the reviews I have written
+
+Acceptance Criteria:
+
+* When I click on "My Reviews" in the sidebar, I should be able view all the reviews I have written
 
 ## **Update**
 * As a logged in user, I can edit my own reviews 
 
 Acceptance Criteria:
 
-* There should be a button on the movie page (where I have already left a review) to take me to a form to edit a review 
+* If I am on a movie page where I have already left a review, I should see an "Edit Review" button to take me to a form to edit a review 
 * The form should clearly indicate what information is necessary (text area, stars (out of 5) )
 * If the form is submitted with invalid data, the form should re-render with error messages
-* If the form is submitted correctly, I should be redirected to the posts page (?????)
+* If the form is submitted correctly, I should be redirected to the posts page (or should it be dynamic?????)
 
 ## **Delete**
 * As a logged in user, I can delete my own reviews 

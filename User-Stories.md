@@ -10,7 +10,7 @@ Acceptance Criteria:
 * The list of movies should be easy to read and tell apart from one another
 * Each movies should include a link to that movie's single resource page (/movies/:id)
 
-Reviews
+# Reviews
 
 ## **Create**
 * As a logged in user, I can add a review for any movie  

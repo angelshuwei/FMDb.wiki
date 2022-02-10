@@ -38,3 +38,30 @@ Acceptance Criteria:
 Acceptance Criteria:
 
 * There should be a delete button on the movie page (where I have already left a review) to take me to a form to delete a review 
+
+# Collections
+
+## **Create**
+* As a logged in user, I can create a collection of movies 
+
+Acceptance Criteria:
+
+* There should be a button on the movie page asking me if I want to add the movie to a collection 
+* Once I click the button I should see a pop up asking if I want to add the movie to a new or existing collection 
+* Once I have successfully added the movie to a collection, I should be redirected to that collection (?)
+
+## **Update**
+* As a logged in user, I can edit my own collections 
+
+Acceptance Criteria:
+
+* When I click on my congregated collections, I should be able to edit any collection's name
+* When I click on any single collection, I should be able to add or remove movies to the collection 
+
+## **Delete**
+* As a logged in user, I can delete my own collections 
+
+Acceptance Criteria:
+
+* When I click on my congregated collections, I should be able to delete any collection
+

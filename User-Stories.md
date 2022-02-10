@@ -1,6 +1,6 @@
 # Movies
 
-### ## **Read**
+### **Read**
 * As a user, I can navigate to a page that displays all of the movies in the database 
 
 Acceptance Criteria:

@@ -74,7 +74,7 @@ Acceptance Criteria:
 
 Acceptance Criteria:
 
-- [ ] When I click on my congregated collections, I should be able to edit any collection's name
+- [ ] When I click on my "Collections", I should be able to edit any collection's name
 - [ ] When I click on any single collection, I should be able to add or remove movies to the collection 
 
 ### **Delete**
@@ -82,7 +82,7 @@ Acceptance Criteria:
 
 Acceptance Criteria:
 
-- [ ] When I click on my congregated collections, I should be able to delete any collection
+- [ ] When I click on my "Collections", I should be able to delete any collection
 
 # Watch Status
 

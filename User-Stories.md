@@ -26,26 +26,26 @@ Acceptance Criteria:
 
 Acceptance Criteria:
 
-* When I click on "My Reviews" in the sidebar, I should be able view all the reviews I have written
+- [ ] When I click on "My Reviews" in the sidebar, I should be able view all the reviews I have written
 
 ### **Update**
 * As a logged in user, I can edit my own reviews 
 
 Acceptance Criteria:
 
-* If I am on a movie page where I have already left a review, I should see an "Edit Review" button to take me to a form to edit a review 
-* If I am viewing all my reviews (users/:userId/reviews), I should see an "Edit Review" button next to my review to take me to a form to edit a review 
-* The form should clearly indicate what information is necessary (text area, stars (out of 5) )
-* If the form is submitted with invalid data, the form should re-render with error messages
-* If the form is submitted correctly, I should be redirected to the reviews page for the movie
+- [ ] If I am on a movie page where I have already left a review, I should see an "Edit Review" button to take me to a form to edit a review 
+- [ ] If I am viewing all my reviews (users/:userId/reviews), I should see an "Edit Review" button next to my review to take me to a form to edit a review 
+- [ ] The form should clearly indicate what information is necessary (text area, stars (out of 5) )
+- [ ] If the form is submitted with invalid data, the form should re-render with error messages
+- [ ] If the form is submitted correctly, I should be redirected to the reviews page for the movie
 
 ### **Delete**
 * As a logged in user, I can delete my own reviews 
 
 Acceptance Criteria:
 
-* There should be a delete button on the movie page (where I have already left a review) to take me to a form to delete a review 
-* If I am viewing all my reviews (users/:userId/reviews), I should see an "Delete Review" button next to my review to delete my review
+- [ ] There should be a delete button on the movie page (where I have already left a review) to take me to a form to delete a review 
+- [ ] If I am viewing all my reviews (users/:userId/reviews), I should see an "Delete Review" button next to my review to delete my review
 
 # Collections
 
@@ -55,34 +55,34 @@ Acceptance Criteria:
 Acceptance Criteria:
 
 * On my "Collections" page:
-> * I should see an "Add new collection" button 
+> - [ ] I should see an "Add new collection" button 
 
 * On a specific movie's page: 
-> * There should be a button on the movie page asking me if I want to add the movie to a collection 
-> * Once I click the button I should see a pop up asking if I want to add the movie to a new or existing collection 
-> * Once I have successfully added the movie to a collection, I should be redirected to that collection (?)
+> - [ ] There should be a button on the movie page asking me if I want to add the movie to a collection 
+> - [ ] Once I click the button I should see a pop up asking if I want to add the movie to a new or existing collection 
+> - [ ] Once I have successfully added the movie to a collection, I should be redirected to that collection (?)
 
 ### **Read**
 * As a logged in user, I can view all of my collections
 
 Acceptance Criteria:
 
-* When I click on "Collections" in the sidebar, I should be able view all the collections I have created 
+- [ ] When I click on "Collections" in the sidebar, I should be able view all the collections I have created 
 
 ### **Update**
 * As a logged in user, I can edit my own collections 
 
 Acceptance Criteria:
 
-* When I click on my congregated collections, I should be able to edit any collection's name
-* When I click on any single collection, I should be able to add or remove movies to the collection 
+- [ ] When I click on my congregated collections, I should be able to edit any collection's name
+- [ ] When I click on any single collection, I should be able to add or remove movies to the collection 
 
 ### **Delete**
 * As a logged in user, I can delete my own collections 
 
 Acceptance Criteria:
 
-* When I click on my congregated collections, I should be able to delete any collection
+- [ ] When I click on my congregated collections, I should be able to delete any collection
 
 # Watch Status
 
@@ -91,18 +91,18 @@ Acceptance Criteria:
 
 Acceptance Criteria:
 
-* When I want to add a movie to a collection, I will be required to select a watch status ("Watched", "Want to Watch", "Currently watching") for that movie 
+- [ ] When I want to add a movie to a collection, I will be required to select a watch status ("Watched", "Want to Watch", "Currently watching") for that movie 
 
 ### **Read**
 * As a logged in user, I can view the watch status of a particular movie in any one of my collections 
 
 Acceptance Criteria:
 
-* When I click on a specific collection, I should see all the movies in that collection along with their respective watch statuses 
+- [ ] When I click on a specific collection, I should see all the movies in that collection along with their respective watch statuses 
 
 ### **Update**
 * As a logged in user, I can edit watch statuses of movies in my collections  
 
 Acceptance Criteria:
 
-* When I click on a movie in my collection, I should see a button allowing me to update the watch status of that movie
+- [ ] When I click on a movie in my collection, I should see a button allowing me to update the watch status of that movie

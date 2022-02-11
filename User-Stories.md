@@ -87,11 +87,11 @@ Acceptance Criteria:
 # Watch Status
 
 ### **Create**
-* As a logged in user, I can create add a watch status to a movie 
+* As a logged in user, I can add a watch status to a movie that is a part of one of my collections
 
 Acceptance Criteria:
 
-* When I want to add a movie to a collection, I will be required to select a watch status ("Watched", "Want to Watch") for that movie 
+* When I want to add a movie to a collection, I will be required to select a watch status ("Watched", "Want to Watch", "Currently watching") for that movie 
 
 ### **Read**
 * As a logged in user, I can view the watch status of a particular movie in any one of my collections 
@@ -105,4 +105,4 @@ Acceptance Criteria:
 
 Acceptance Criteria:
 
-* When I click on a movie in my collection, I should see a button allowing me to update the watch status 
+* When I click on a movie in my collection, I should see a button allowing me to update the watch status of that movie

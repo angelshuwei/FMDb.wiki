@@ -65,13 +65,13 @@ Routes from page:
 
 * PUT /users/:userId/reviews/:reviewId
 
-# /users/:userId/reviews/:reviewId/delete
+# /users/:userId/reviews/:reviewId
 
 This page displays a review with a delete button
 
 Route to page:
 
-* GET /users/:userId/reviews/:reviewId/delete
+* GET /users/:userId/reviews/:reviewId
 Routes from page:
 
 * DELETE /users/:userId/reviews/:reviewId

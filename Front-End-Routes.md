@@ -24,13 +24,13 @@ Route to page:
 
 * GET /movies
 
-# /movies/:movieId/reviews
+# /movies/:movieId
 
-This page displays all the reviews for a particular movie
+This page displays the movie's description and all the reviews for a particular movie
 
 Route to page:
 
-* GET /movies/:movieId/reviews
+* GET /movies/:movieId
 
 # /users/signup
 
@@ -54,38 +54,27 @@ Routes from page:
 
 * POST /users/login
 
-# /movies/:movieId/new-review
-
-This page displays a form for creating a new review for a particular movie
-
-Route to page:
-
-* GET /movies/:movieId/new-review
-Routes from page:
-
-* POST /movies/:movieId/reviews
-
-# /movies/:movieId/reviews/:reviewId/edit
+# /users/:userId/reviews/:reviewId/edit
 
 This page displays a form for editing an existing review for a particular movie
 
 Route to page:
 
-* GET /movies/:movieId/reviews/:reviewId/edit
+* GET /users/:userId/reviews/:reviewId/edit
 Routes from page:
 
-* PUT /movies/:movieId/reviews
+* PUT /users/:userId/reviews/:reviewId
 
-# /movies/:movieId/reviews/:reviewId/delete
+# /users/:userId/reviews/:reviewId/delete
 
 This page displays a review with a delete button
 
 Route to page:
 
-* GET /movies/:movieId/reviews/:reviewId/delete
+* GET /users/:userId/reviews/:reviewId/delete
 Routes from page:
 
-* DELETE /movies/:movieId/reviews/:reviewId
+* DELETE /users/:userId/reviews/:reviewId
 
 # /users/:userId/collections
 
@@ -98,5 +87,17 @@ Route to page:
 Routes from page:
 
 * POST /users/:userId/collection/new
+
+# /users/:userId/collections/:collectionId
+
+This page displays all the movies of a particular collection 
+
+Route to page:
+
+* GET /users/:userId/collections/:collectionId
+
+Routes from page:
+
+* POST /users/:userId/collections/:
 
 

@@ -1,4 +1,4 @@
-## `User`
+## `Users`
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
@@ -9,7 +9,7 @@
 | updated_at  | datetime  | not null                  |
 * index on `email, unique: true`
 
-## `Movie`
+## `Movies`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -19,7 +19,7 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-## `Collection`
+## `Collections`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -29,7 +29,7 @@
 | updated_at  | datetime  | not null              |
 * `userId` references `user` table
 
-## `CollectionMovie `(join table)
+## `CollectionMovies`(join table)
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
@@ -40,7 +40,7 @@
 * `movieId` references `movie` table
 * `collectionId` references `collection` table
 
-## Review
+## `Reviews`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -50,21 +50,20 @@
 | movieId     | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-* `userId` references `user `table
-* `movieId` references `movie `table
+* `userId` references `user` table
+* `movieId` references `movie` table
 
-## `WatchStatus`
+## `WatchStatuses`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | status      | string    |               |
+| userID | integer | not null, foreign key|
 | movieId     | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 * `movieId` references `movie` table
-
-questions:
-- one user can have many collections; many collections belong to one user
+e
 
 ## bonus (TBD. ignore for now)
 * likes

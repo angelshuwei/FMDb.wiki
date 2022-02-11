@@ -36,7 +36,7 @@ Acceptance Criteria:
 * If I am on a movie page where I have already left a review, I should see an "Edit Review" button to take me to a form to edit a review 
 * The form should clearly indicate what information is necessary (text area, stars (out of 5) )
 * If the form is submitted with invalid data, the form should re-render with error messages
-* If the form is submitted correctly, I should be redirected to the posts page (or should it be dynamic?????)
+* If the form is submitted correctly, I should be redirected to the reviews page for the movie
 
 ### **Delete**
 * As a logged in user, I can delete my own reviews 

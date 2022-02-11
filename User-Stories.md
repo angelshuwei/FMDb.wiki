@@ -5,9 +5,9 @@
 
 Acceptance Criteria:
 
-* There should be a navigation link to the "/movies" page
-* The list of movies should be easy to read and tell apart from one another
-* Each movie should include a link to that movie's single resource page (/movies/:id)
+- [ ] There should be a navigation link to the "/movies" page
+- [ ] The list of movies should be easy to read and tell apart from one another
+- [ ] Each movie should include a link to that movie's single resource page (/movies/:id)
 
 # Reviews
 

@@ -96,8 +96,5 @@ Route to page:
 
 * GET /users/:userId/collections/:collectionId
 
-Routes from page:
-
-* POST /users/:userId/collections/:
 
 

@@ -16,10 +16,10 @@ Acceptance Criteria:
 
 Acceptance Criteria:
 
-* There should be a button on the movie page to take me to a form to add a review 
-* The form should clearly indicate what information is necessary (text area to fill out, stars to select (out of 5) )
-* If the form is submitted with invalid data, the form should re-render with error messages
-* If the form is submitted correctly, I should be redirected to the reviews page for that movie 
+- [ ] There should be a button on the movie page to take me to a form to add a review 
+- [ ] The form should clearly indicate what information is necessary (text area to fill out, stars to select (out of 5) )
+- [ ] If the form is submitted with invalid data, the form should re-render with error messages
+- [ ] If the form is submitted correctly, I should be redirected to the reviews page for that movie 
 
 ### **Read**
 * As a logged in user, I can view all of the reviews I have written

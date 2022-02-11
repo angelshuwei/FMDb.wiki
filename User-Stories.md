@@ -34,6 +34,7 @@ Acceptance Criteria:
 Acceptance Criteria:
 
 * If I am on a movie page where I have already left a review, I should see an "Edit Review" button to take me to a form to edit a review 
+* If I am viewing all my reviews (users/:userId/reviews), I should see an "Edit Review" button next to my review to take me to a form to edit a review 
 * The form should clearly indicate what information is necessary (text area, stars (out of 5) )
 * If the form is submitted with invalid data, the form should re-render with error messages
 * If the form is submitted correctly, I should be redirected to the reviews page for the movie
@@ -44,6 +45,7 @@ Acceptance Criteria:
 Acceptance Criteria:
 
 * There should be a delete button on the movie page (where I have already left a review) to take me to a form to delete a review 
+* If I am viewing all my reviews (users/:userId/reviews), I should see an "Delete Review" button next to my review to delete my review
 
 # Collections
 
@@ -52,9 +54,13 @@ Acceptance Criteria:
 
 Acceptance Criteria:
 
-* There should be a button on the movie page asking me if I want to add the movie to a collection 
-* Once I click the button I should see a pop up asking if I want to add the movie to a new or existing collection 
-* Once I have successfully added the movie to a collection, I should be redirected to that collection (?)
+* On my "Collections" page:
+> * I should see an "Add new collection" button 
+
+* On a specific movie's page: 
+> * There should be a button on the movie page asking me if I want to add the movie to a collection 
+> * Once I click the button I should see a pop up asking if I want to add the movie to a new or existing collection 
+> * Once I have successfully added the movie to a collection, I should be redirected to that collection (?)
 
 ### **Read**
 * As a logged in user, I can view all of my collections

@@ -64,7 +64,25 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 * `movieId` references `movie` table
-e
+
+## `GenreMovies`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| movieId     | integer   | not null, foreign key|
+| genreId     | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+* `movieId` references `movie` table
+* `genreId` references `genre` table
+
+## `Genres`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 ## bonus (TBD. ignore for now)
 * likes

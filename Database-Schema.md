@@ -16,8 +16,9 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 | description | text      |                       |
-| releaseYear | integer      |                       |
-|imageURL | string | not null
+| director    | string    |                       |
+| releaseYear | integer   |                       |
+| imageURL    | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 

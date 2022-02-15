@@ -2,12 +2,12 @@
 
 A navbar is displayed across all pages of the app, and contains links to:
 
-* GET /movies
-* GET /users/signup
-* GET /users/login
-* GET /users/logout
-* GET /users/:userId/collections
-* GET /users/:userId/reviews
+* GET /movie
+* GET /user/signup
+* GET /user/login
+* GET /user/logout
+* GET /user/:userId/collection
+* GET /user/:userId/review
 
 # /
 This is the Cinematch's splash page with info about the site
@@ -16,85 +16,85 @@ Route to page:
 
 * GET /
 
-# /movies
+# /movie
 
 This page displays all movies in database 
 
 Route to page:
 
-* GET /movies
+* GET /movie
 
-# /movies/:movieId
+# /movie/:movieId
 
 This page displays the movie's description and all the reviews for a particular movie
 
 Route to page:
 
-* GET /movies/:movieId
+* GET /movie/:movieId
 
-# /users/signup
+# /user/signup
 
 This page displays a sign up form
 
 Route to page:
 
-* GET /users/signup
+* GET /user/signup
 Routes from page:
 
-POST /users/signup
+POST /user/signup
 
-# /users/login
+# /user/login
 
 This page displays a log in form
 
 Route to page:
 
-* GET /users/login
+* GET /user/login
 Routes from page:
 
-* POST /users/login
+* POST /user/login
 
-# /users/:userId/reviews/:reviewId/edit
+# /user/:userId/review/:reviewId/edit
 
 This page displays a form for editing an existing review for a particular movie
 
 Route to page:
 
-* GET /users/:userId/reviews/:reviewId/edit
+* GET /user/:userId/review/:reviewId/edit
 Routes from page:
 
-* PUT /users/:userId/reviews/:reviewId
+* PUT /user/:userId/review/:reviewId
 
-# /users/:userId/reviews/:reviewId
+# /user/:userId/review/:reviewId
 
 This page displays a review with a delete button
 
 Route to page:
 
-* GET /users/:userId/reviews/:reviewId
+* GET /user/:userId/review/:reviewId
 Routes from page:
 
-* DELETE /users/:userId/reviews/:reviewId
+* DELETE /user/:userId/review/:reviewId
 
-# /users/:userId/collections
+# /user/:userId/collection
 
 This page displays all the collections a user has 
 
 Route to page:
 
-* GET /users/:userId/collections
+* GET /user/:userId/collection
 
 Routes from page:
 
-* POST /users/:userId/collection/new
+* POST /user/:userId/collection/new
 
-# /users/:userId/collections/:collectionId
+# /user/:userId/collection/:collectionId
 
 This page displays all the movies of a particular collection 
 
 Route to page:
 
-* GET /users/:userId/collections/:collectionId
+* GET /user/:userId/collection/:collectionId
 
 
 

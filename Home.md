@@ -1,1 +1,1 @@
-Welcome to the cinematch wiki!
+Welcome to the FMDb wiki!

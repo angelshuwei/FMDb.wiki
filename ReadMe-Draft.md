@@ -81,13 +81,13 @@ On the log in page, click "Demo Login".
 # Features
 
 ## Collections
-<!-- <img src="https://github.com/cc-y-zhao/Book-In-Style/blob/misc_v5/react-app/public/images/collections.png?raw=true" width="580" height="350" /> -->
+<img width="700" height="350" alt="collections" src="https://github.com/cc-y-zhao/Book-In-Style/blob/misc_v5/react-app/public/images/collections.png?raw=true">
 
 Users can create, edit, and delete movie collections.
    
 ## Reviews
-<!-- <img src="https://github.com/cc-y-zhao/Book-In-Style/blob/misc_v5/react-app/public/images/reviews.png?raw=true" width="580" height="350" /> -->
+<img src="https://github.com/cc-y-zhao/Book-In-Style/blob/misc_v5/react-app/public/images/reviews.png?raw=true" width="480" height="950" />
 
-Users can create, update, and delete reviews.
+Users can create, update, and delete ratings and reviews.
 
 <br>

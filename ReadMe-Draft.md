@@ -1,6 +1,6 @@
 # FMDb
 
-<img width="1023" alt="image" src="https://github.com/cc-y-zhao/renttheroadshow/blob/main/frontend/public/images/homepage.png?raw=true">
+<img width="1023" alt="image" src="https://github.com/cc-y-zhao/renttheroadshow/blob/main/frontend/public/images/fmdb_homepage.png?raw=true">
 
 [FMDb](https://fmdb-group-project.herokuapp.com/), inspired by [IMDb](https://www.imdb.com/?ref_=nv_home), is an online movie database where users can explore movies, create collections, and leave ratings and reviews.
 
